@@ -1,5 +1,7 @@
 # Good configurations of random walk in random scenery under two-sided conditioning
 
+Zenodo: [doi:10.5281/zenodo.24191808](https://doi.org/10.5281/zenodo.24191808) (all versions).
+
 Yitzchak Shmalo
 
 Let S be a nearest-neighbour walk on Z with probability p of a step to the right, and let Y_t = C(S_t) be the colour
