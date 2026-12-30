@@ -1,5 +1,7 @@
 # Good configurations of random walk in random scenery under two-sided conditioning
 
+Paper: [main.pdf](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24191808](https://doi.org/10.5281/zenodo.24191808) (all versions).
 
 Yitzchak Shmalo
